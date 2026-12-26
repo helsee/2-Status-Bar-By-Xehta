@@ -139,6 +139,27 @@ For the latest APK files and version information, visit the repository's Release
 
 Latest Version: v27.1
 
+💻 Languages & Technologies
+
+This project is primarily developed using Kotlin, with XML and Gradle supporting the Android application structure and build system.
+
+Language| Percentage
+🟣 Kotlin| 91.7%
+🟠 XML| 7.1%
+🔵 Gradle| 1.1%
+⚙️ Properties| 0.0%
+
+🛠️ Tech Stack
+
+- Kotlin — Main application development.
+- XML — Android layouts and resources.
+- Gradle — Build automation and dependency management.
+- Properties — Project configuration.
+
+Primary Language: Kotlin
+Platform: Android
+Developer: Xehta
+
 ---
 
 ❤️ Support the Project
