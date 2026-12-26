@@ -163,6 +163,21 @@ Platform: Android
 Developer: Xehta
 
 ---
+📸 Screenshots
+
+Explore both status bar experiences.
+
+🍎 iOS Status Bar
+
+<p align="center">
+  <img src="Screenshot_20261226-190923.png" width="300" alt="iOS Status Bar Screenshot">
+</p>🤖 Android Status Bar
+
+<p align="center">
+  <img src="Screenshot_20261226-190930.png" width="300" alt="Android Status Bar Screenshot">
+</p>
+
+---
 
 ❤️ Support the Project
 
