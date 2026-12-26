@@ -139,6 +139,8 @@ For the latest APK files and version information, visit the repository's Release
 
 Latest Version: v27.1
 
+---
+
 💻 Languages & Technologies
 
 This project is primarily developed using Kotlin, with XML and Gradle supporting the Android application structure and build system.
