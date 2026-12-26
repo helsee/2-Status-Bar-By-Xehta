@@ -176,7 +176,43 @@ Explore both status bar experiences.
 <p align="center">
   <img src="Screenshot_20261226-190930.png" width="300" alt="Android Status Bar Screenshot">
 </p>
+---
+🌍 Open Source Project
 
+iOS Status Bar & Android Status Bar is an open-source project developed by Xehta.
+
+We believe in transparency, freedom, and community-driven development.
+
+📜 License
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+Under the terms of this license, you are allowed to:
+
+- 📖 View and study the source code.
+- 🛠️ Modify and improve the project.
+- 🔄 Redistribute the original source code.
+- 🚀 Distribute modified versions under GPL-3.0 terms.
+
+🤝 Open Source Philosophy
+
+We welcome developers, contributors, and Android enthusiasts who want to explore, improve, and contribute to the project.
+
+Built openly. Developed with passion. Shared with everyone.
+
+License: "GNU GPL-3.0" (LICENSE)
+
+© 2026 Xehta. All rights reserved under the terms of GPL-3.0.
+---
+📜 License
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+You are free to use, study, modify, and redistribute this project under the terms of the license.
+
+See the "LICENSE" (LICENSE) file for details.
+
+Copyright © 2026 Xehta.
 ---
 
 ❤️ Support the Project
