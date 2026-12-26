@@ -203,7 +203,9 @@ Built openly. Developed with passion. Shared with everyone.
 License: "GNU GPL-3.0" (LICENSE)
 
 © 2026 Xehta. All rights reserved under the terms of GPL-3.0.
+
 ---
+
 📜 License
 
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
@@ -213,6 +215,7 @@ You are free to use, study, modify, and redistribute this project under the term
 See the "LICENSE" (LICENSE) file for details.
 
 Copyright © 2026 Xehta.
+
 ---
 
 ❤️ Support the Project
