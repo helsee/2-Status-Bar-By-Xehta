@@ -176,7 +176,9 @@ Explore both status bar experiences.
 <p align="center">
   <img src="Screenshot_20261226-190930.png" width="300" alt="Android Status Bar Screenshot">
 </p>
+
 ---
+
 🌍 Open Source Project
 
 iOS Status Bar & Android Status Bar is an open-source project developed by Xehta.
